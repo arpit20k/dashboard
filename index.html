@@ -1,79 +1,228 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link href="style.css" rel="stylesheet">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Dashboard</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="header">
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-table-cells-large"></i>
+            <h2>Dashboard</h2>
+        </div>
+
+        <nav>
+            <ul>
+                <li><i class="fa-solid fa-house"></i> Home</li>
+                <li><i class="fa-solid fa-id-card"></i> Profile</li>
+                <li><i class="fa-solid fa-message"></i> Messages</li>
+                <li><i class="fa-solid fa-clock"></i> History</li>
+                <li><i class="fa-solid fa-file"></i> Tasks</li>
+                <li><i class="fa-solid fa-users"></i> Communities</li>
+            </ul>
+
+            <ul class="bottom-nav">
+                <li><i class="fa-solid fa-gear"></i> Settings</li>
+                <li><i class="fa-solid fa-circle-question"></i> Support</li>
+                <li><i class="fa-solid fa-shield"></i> Privacy</li>
+            </ul>
+        </nav>
+
+    </aside>
+
+    <!-- Header -->
+    <header class="header">
+
         <div class="search">
-            <img src="icons/magnify.svg" alt="search">
-            <input id="searchbar" type="search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text">
         </div>
-        <div class="ring">
 
+        <div class="top-right">
+            <i class="fa-regular fa-bell"></i>
+            <img src="https://i.pravatar.cc/50" alt="">
+            <span>Morgan Oakley</span>
         </div>
-        <div class="name">
-            <p>Arpit Kumar</p>
-        </div>
-    </div>
 
-    <div class="sidebar">
-        <div class="icon">
-            <p>Dashboard</p>
+        <div class="profile">
+            <img src="https://i.pravatar.cc/90" alt="">
+            <div>
+                <p>Hi there,</p>
+                <h2>Morgan Oakley (@morgan)</h2>
+            </div>
         </div>
-        <div class="sidecontent">
 
-        </div>
-        <div class="sidecontent">
-
-        </div>
-        <div class="sidecontent">
-
-        </div>
-        <div class="sidecontent">
-
-        </div>
-        <div class="sidecontent">
-
-        </div>
-        <div class="sidecontent">
-
-        </div>
-        <div class="sidecontent">
-
-        </div>
-        <div class="sidecontent">
-
-        </div>
-        <div class="sidecontent">
-
-        </div>
-        <div class="sidecontent">
-
-        </div>
-    </div>
-
-    <div class="greet">
-        <form action="#">
+        <div class="actions">
             <button>New</button>
             <button>Upload</button>
             <button>Share</button>
-        </form>
-    </div>
-
-    <div class="main-area">
-        <div class="projects">
-
         </div>
-        <div class="announcement">
 
-        </div>
-        <div class="trending">
+    </header>
 
-        </div>
-    </div>
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <section class="projects">
+
+            <h3>Your Projects</h3>
+
+            <div class="project-grid">
+
+                <div class="card">
+                    <h4>Super Cool Project</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+                    <div class="icons">
+                        <i class="fa-regular fa-star"></i>
+                        <i class="fa-regular fa-eye"></i>
+                        <i class="fa-solid fa-code-branch"></i>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h4>Less Cool Project</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+                    <div class="icons">
+                        <i class="fa-regular fa-star"></i>
+                        <i class="fa-regular fa-eye"></i>
+                        <i class="fa-solid fa-code-branch"></i>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h4>Impossible App</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+                    <div class="icons">
+                        <i class="fa-regular fa-star"></i>
+                        <i class="fa-regular fa-eye"></i>
+                        <i class="fa-solid fa-code-branch"></i>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h4>Easy Peasy App</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+                    <div class="icons">
+                        <i class="fa-regular fa-star"></i>
+                        <i class="fa-regular fa-eye"></i>
+                        <i class="fa-solid fa-code-branch"></i>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h4>Ad Blocker</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+                    <div class="icons">
+                        <i class="fa-regular fa-star"></i>
+                        <i class="fa-regular fa-eye"></i>
+                        <i class="fa-solid fa-code-branch"></i>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h4>Money Maker</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+                    <div class="icons">
+                        <i class="fa-regular fa-star"></i>
+                        <i class="fa-regular fa-eye"></i>
+                        <i class="fa-solid fa-code-branch"></i>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Right Sidebar -->
+        <aside class="right-sidebar">
+
+            <div>
+                <h3>Announcements</h3>
+
+                <div class="announcement-box">
+                    <div>
+                        <h4>Site Maintenance</h4>
+                        <p>Lorem ipsum dolor sit amet.</p>
+                    </div>
+
+                    <hr>
+
+                    <div>
+                        <h4>Community Share Day</h4>
+                        <p>Lorem ipsum dolor sit amet.</p>
+                    </div>
+
+                    <hr>
+
+                    <div>
+                        <h4>Updated Privacy Policy</h4>
+                        <p>Lorem ipsum dolor sit amet.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h3>Trending</h3>
+
+                <div class="trending-box">
+
+                    <div class="user">
+                        <img src="https://i.pravatar.cc/40?img=1">
+                        <div>
+                            <strong>@tegan</strong>
+                            <p>World Peace Builder</p>
+                        </div>
+                    </div>
+
+                    <div class="user">
+                        <img src="https://i.pravatar.cc/40?img=2">
+                        <div>
+                            <strong>@morgan</strong>
+                            <p>Super Cool Project</p>
+                        </div>
+                    </div>
+
+                    <div class="user">
+                        <img src="https://i.pravatar.cc/40?img=3">
+                        <div>
+                            <strong>@kendall</strong>
+                            <p>Life Changing App</p>
+                        </div>
+                    </div>
+
+                    <div class="user">
+                        <img src="https://i.pravatar.cc/40?img=4">
+                        <div>
+                            <strong>@alex</strong>
+                            <p>No Traffic Maker</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </aside>
+
+    </main>
+
+</div>
+
 </body>
 </html>
